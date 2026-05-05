@@ -1,0 +1,31 @@
+{
+    "providerId": "upuai.com.br",
+    "providerName": "Upuai",
+    "serviceId": "custom",
+    "serviceName": "Upuai Custom Domain",
+    "version": 1,
+    "logoUrl": "https://upuai.com.br/logo.svg",
+    "description": "Connect a custom domain to a Upuai service.",
+    "variableDescription": "target is the Upuai CNAME endpoint. verifyHost is the TXT record host for ownership verification. verification is the verification token.",
+    "syncPubKeyDomain": "upuai.com.br",
+    "syncRedirectDomain": "upuai.com.br",
+    "hostRequired": true,
+    "records": [
+        {
+            "type": "CNAME",
+            "groupId": "cname",
+            "host": "@",
+            "pointsTo": "%target%",
+            "ttl": "3600"
+        },
+        {
+            "type": "TXT",
+            "groupId": "verification",
+            "host": "%verifyHost%",
+            "ttl": "3600",
+            "data": "upuai-verify=%verification%",
+            "txtConflictMatchingMode": "Prefix",
+            "txtConflictMatchingPrefix": "upuai-verify="
+        }
+    ]
+}
