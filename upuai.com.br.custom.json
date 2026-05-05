@@ -4,7 +4,7 @@
     "serviceId": "custom",
     "serviceName": "Upuai Custom Domain",
     "version": 1,
-    "logoUrl": "https://upuai.com.br/logo.svg",
+    "logoUrl": "https://upuai.com.br/upuai-icon-black.svg",
     "description": "Connect a custom domain to a Upuai service.",
     "variableDescription": "target is the Upuai CNAME endpoint. verifyHost is the TXT record host for ownership verification. verification is the verification token.",
     "syncPubKeyDomain": "upuai.com.br",
